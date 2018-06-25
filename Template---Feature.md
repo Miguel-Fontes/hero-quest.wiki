@@ -6,7 +6,7 @@ Some nice description
 
 ## Tasks
 
-- [] a task
+- [ ] a task
 
 ## Related
 
