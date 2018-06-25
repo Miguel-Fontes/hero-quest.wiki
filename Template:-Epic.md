@@ -10,4 +10,4 @@ Some description
 
 ## Tasks
 
-- [ ] a task
+- [ ] a task with child issue link #x 
