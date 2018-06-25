@@ -1,0 +1,2 @@
+- **Basic attack**: d6 plus a Hero's Strength;
+- **Initiative**: d20 roll plus the Hero's Dexterity attribute value;
