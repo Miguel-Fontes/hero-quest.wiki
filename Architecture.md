@@ -1,1 +1,1 @@
-![hero quest - class](https://user-images.githubusercontent.com/15656072/41825272-e00ad472-77f3-11e8-933b-2f2f051885fc.png)
+![hero quest - class](https://user-images.githubusercontent.com/15656072/42003213-b14c2b5a-7a40-11e8-8d76-a16bab75fc43.png)
